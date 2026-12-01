@@ -5,7 +5,10 @@ name: Safety checks
 on:
   push:
     branches: [main, master]
+    # A push that only changes notes, handoffs or mockups starts nothing.
+    paths-ignore: ['**/*.md', 'mockups/**', 'handoff/**', 'notes/**']
   pull_request:
+    paths-ignore: ['**/*.md', 'mockups/**', 'handoff/**', 'notes/**']
   schedule:
     - cron: '17 8 * * *' # nightly full run, catches anything that slipped through
   workflow_dispatch: # adds a "Run workflow" button on the Actions tab
