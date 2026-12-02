@@ -1,5 +1,5 @@
 #!/bin/bash
-cd "/Users/starkyproductions/Library/CloudStorage/GoogleDrive-starky@starkymorillo.com/My Drive/Claude/Callback"
+cd "$(dirname "$0")" || exit 1
 git add .
 echo "What did you change?"
 read message
