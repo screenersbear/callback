@@ -14,10 +14,10 @@
     "test:report": "playwright show-report reports/playwright"
   },
   "devDependencies": {
-    "@lhci/cli": "^0.17.0",
-    "@playwright/test": "^1.66.0",
-    "@stryker-mutator/core": "^10.1.1",
-    "@stryker-mutator/vitest-runner": "^10.1.1",
+    "@lhci/cli": "^0.18.0",
+    "@playwright/test": "^1.66.1",
+    "@stryker-mutator/core": "^10.2.0",
+    "@stryker-mutator/vitest-runner": "^10.2.0",
     "@vitest/coverage-v8": "^5.1.2",
     "fake-indexeddb": "^6.2.9",
     "http-server": "^14.1.1",
